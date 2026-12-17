@@ -1,0 +1,21 @@
+name: screenshots
+on:
+  push:
+    branches: [main]
+    paths: [index.html, shots.mjs, .github/workflows/shots.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm i puppeteer-core@23
+      - run: CHROME=$(which google-chrome) node shots.mjs shots
+      - run: |
+          git config user.name "sisarasa-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add shots
+          git commit -m "Update screenshots [skip ci]" || true
+          git push
