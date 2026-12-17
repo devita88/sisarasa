@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SisaRasa · Selamatkan rasa, kurangi sisa</title>
+<title>SisaRasa | Selamatkan rasa, kurangi sisa</title>
 <meta name="description" content="SisaRasa: prototipe aplikasi penghubung toko makanan dan pembeli untuk menjual makanan surplus di kawasan kampus Surabaya. Filter halal, nonhalal, dan simulasi pemesanan.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -63,16 +63,16 @@ nav a:hover{background:rgba(255,255,255,.1)}
 </style>
 <section class="hero" id="beranda"><div class="wrap">
 <div>
-<h1>Makanan enak sore ini,<br><span>harga separuh.</span></h1>
-<p>SisaRasa adalah aplikasi penghubung. Toko di sekitar kampus mengunggah paket makanan surplus yang masih layak, kamu memesan dan mengambilnya sendiri di toko. Kami hanya menyediakan aplikasinya.</p>
+<h1>Makanan layak konsumsi,<br><span>harga separuh.</span></h1>
+<p>SisaRasa adalah aplikasi penghubung. Toko di sekitar kampus mengunggah paket makanan surplus yang masih layak, lalu pembeli memesan dan mengambilnya langsung di toko. SisaRasa hanya berperan sebagai penyedia aplikasi.</p>
 <div class="cta"><a class="btn ice" href="#paket" style="text-decoration:none;display:inline-flex;align-items:center">Lihat paket terdekat</a><a class="btn ghost" href="#cara" style="text-decoration:none;display:inline-flex;align-items:center">Cara memesan</a></div>
-<div class="stats"><div><b>≥50%</b><span>lebih hemat per paket</span></div><div><b>4 pilihan</b><span>filter status halal</span></div><div><b>0 ongkir</b><span>ambil sendiri di toko</span></div></div>
+<div class="stats"><div><b>≥50%</b><span>lebih hemat per paket</span></div><div><b>5 pilihan</b><span>filter status halal</span></div><div><b>Rp0</b><span>ongkos kirim, diambil di toko</span></div></div>
 </div>
 <div class="collage">
 <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&q=70" alt="Croissant dan pastry di etalase">
 <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&q=70" alt="Piring nasi goreng">
 <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=500&q=70" alt="Dimsum dalam kukusan bambu">
-<div class="tag">Roti Keputih · Halal bersertifikat<small>Rp20.000 · sisa 2 paket · ambil 19.00</small></div>
+<div class="tag">Roti Keputih (Halal bersertifikat)<small>Rp20.000, sisa 2 paket, ambil pukul 19.00</small></div>
 </div>
 </div></section>
 
@@ -110,16 +110,16 @@ select{border:1.5px solid var(--silver);border-radius:999px;padding:10px 14px;fo
 .halalmark{width:18px;height:18px;border-radius:50%;background:var(--ok);color:#fff;font-size:10px;display:grid;place-items:center;font-weight:800}
 </style>
 <section id="paket"><div class="wrap">
-<div class="head"><div><h2>Paket surplus hari ini</h2><p>Semua toko boleh bergabung, halal maupun nonhalal. Kamu yang memilih mau melihat apa lewat filter di bawah.</p></div></div>
+<div class="head"><div><h2>Paket surplus hari ini</h2><p>Semua toko dapat bergabung, baik yang menjual produk halal maupun nonhalal. Pembeli dapat memilih paket yang ingin ditampilkan melalui filter di bawah ini.</p></div></div>
 <div class="panel">
-<div class="row"><input id="q" type="search" placeholder="Cari toko atau makanan, misal: roti, dimsum" aria-label="Cari paket">
+<div class="row"><input id="q" type="search" placeholder="Cari toko atau makanan, misalnya roti atau dimsum" aria-label="Cari paket">
 <select id="sort" aria-label="Urutkan"><option value="dist">Terdekat</option><option value="price">Termurah</option><option value="save">Diskon terbesar</option><option value="time">Jam ambil paling awal</option></select></div>
 <div class="row" role="group" aria-label="Filter status halal"><strong>Status halal</strong><span id="fHalal"></span></div>
 <div class="row" role="group" aria-label="Filter kategori"><strong>Kategori</strong><span id="fCat"></span></div>
 </div>
 <p class="note" id="legend"></p>
 <div class="grid" id="list"></div>
-<p class="note">Toko, harga, dan stok di atas adalah data contoh untuk simulasi. Foto: Unsplash.</p>
+<p class="note">Toko, harga, dan stok di atas merupakan data contoh untuk simulasi. Foto: Unsplash.</p>
 </div></section>
 
 <style>
@@ -135,13 +135,13 @@ select{border:1.5px solid var(--silver);border-radius:999px;padding:10px 14px;fo
 @media(max-width:520px){.steps{grid-template-columns:1fr}}
 </style>
 <section id="cara"><div class="wrap">
-<div class="head"><div><h2>Cara memesan</h2><p>Lima langkah, tanpa ongkos kirim. Di prototipe ini pembayaran hanya simulasi, tidak ada uang yang ditarik.</p></div></div>
+<div class="head"><div><h2>Cara memesan</h2><p>Pemesanan terdiri atas lima langkah tanpa ongkos kirim. Pada prototipe ini, pembayaran bersifat simulasi sehingga tidak ada dana yang ditarik.</p></div></div>
 <div class="steps">
 <div class="step"><h3>Pilih filter</h3><p>Atur status halal dan kategori, lalu cari paket terdekat dari kampus.</p></div>
 <div class="step"><h3>Buka paket</h3><p>Lihat isi kategori, jam ambil, alergen, dan label halal toko.</p></div>
-<div class="step"><h3>Isi pesanan</h3><p>Tentukan jumlah (maks. 2), nama, dan pilih opsi Beli untuk Berbagi bila mau.</p></div>
-<div class="step"><h3>Bayar</h3><p>Pilih QRIS atau e-wallet. Di sini cukup tekan tombol simulasi bayar.</p></div>
-<div class="step"><h3>Ambil di toko</h3><p>Tunjukkan kode ambil ke kasir pada jam yang tertera.</p></div>
+<div class="step"><h3>Isi pesanan</h3><p>Tentukan jumlah (maksimal 2), nama pengambil, dan opsi Beli untuk Berbagi apabila diinginkan.</p></div>
+<div class="step"><h3>Bayar</h3><p>Pilih QRIS atau dompet digital, lalu tekan tombol simulasi pembayaran.</p></div>
+<div class="step"><h3>Ambil di toko</h3><p>Tunjukkan kode ambil kepada kasir pada jam yang tertera.</p></div>
 </div>
 </div></section>
 
@@ -161,27 +161,27 @@ select{border:1.5px solid var(--silver);border-radius:999px;padding:10px 14px;fo
 @media(max-width:860px){.two{grid-template-columns:1fr}.hl{grid-template-columns:1fr 1fr}}
 </style>
 <section id="tentang"><div class="wrap">
-<h2>SisaRasa hanya penyedia aplikasi</h2>
-<p style="max-width:720px;color:#b6c4de">Kami tidak memasak, menyimpan, atau mengantar makanan. Toko mitra tetap menjadi penjual dan bertanggung jawab atas mutu serta status halal produknya. SisaRasa menyediakan aplikasi, pembayaran, verifikasi mitra, dan pengolahan data.</p>
-<div class="flow"><span>Toko mitra unggah paket</span><i>→</i><span>Aplikasi SisaRasa</span><i>→</i><span>Pembeli pesan &amp; bayar</span><i>→</i><span>Ambil di toko</span><i>→</i><span>Sisa ke bank pangan</span></div>
+<h2>SisaRasa sebagai penyedia aplikasi</h2>
+<p style="max-width:720px;color:#b6c4de">SisaRasa tidak memasak, menyimpan, atau mengantar makanan. Toko mitra tetap menjadi penjual dan bertanggung jawab atas mutu serta status halal produknya. SisaRasa menyediakan aplikasi, pembayaran, verifikasi mitra, dan pengolahan data.</p>
+<div class="flow"><span>Toko mitra mengunggah paket</span><i>→</i><span>Aplikasi SisaRasa</span><i>→</i><span>Pembeli memesan dan membayar</span><i>→</i><span>Ambil di toko</span><i>→</i><span>Sisa disalurkan ke bank pangan</span></div>
 <div class="two">
-<div class="box"><h3>Kalau surplus makanan habis, bisnis tetap jalan</h3><ul>
-<li><b>Langganan prediksi produksi</b> dan laporan data kawasan: makin sedikit sisa toko, makin terasa manfaatnya.</li>
-<li><b>Ragam mitra</b>: minimarket, katering, kantin dan konsumsi acara kampus yang surplusnya muncul di jam berbeda.</li>
+<div class="box"><h3>Strategi saat surplus makanan berkurang</h3><ul>
+<li><b>Langganan prediksi produksi</b> dan laporan data kawasan: semakin sedikit sisa toko, semakin terasa manfaatnya.</li>
+<li><b>Ragam mitra</b>: minimarket, katering, kantin, serta konsumsi acara kampus yang surplusnya muncul pada jam berbeda.</li>
 <li><b>Perluasan klaster</b> ke kampus lain (Unesa, UINSA, UPN) saat paket per toko menurun.</li>
-<li><b>Beli untuk Berbagi</b> yang bisa disponsori program CSR dan disalurkan lewat bank pangan.</li>
-<li>Turunnya surplus dicatat sebagai keberhasilan SDG 12.3, bukan kegagalan.</li></ul></div>
+<li><b>Beli untuk Berbagi</b> yang dapat disponsori program CSR dan disalurkan melalui bank pangan.</li>
+<li>Penurunan surplus dicatat sebagai capaian SDG 12.3.</li></ul></div>
 <div class="box"><h3>Halal, belum bersertifikat, dan nonhalal</h3><ul>
-<li><b>Halal bersertifikat</b>: toko punya sertifikat dan cap halal resmi.</li>
-<li><b>Halal belum bersertifikat</b>: toko menyatakan bahan halal tetapi belum punya cap. Tetap boleh tampil, diberi label jelas, dan diarahkan ke program sertifikasi halal gratis.</li>
-<li><b>Nonhalal</b>: boleh bergabung dengan keterangan tidak halal yang jelas.</li>
-<li>Pembeli bebas memilih: tampilkan semua, hanya halal, hanya yang bercap, atau nonhalal.</li></ul></div>
+<li><b>Halal bersertifikat</b>: toko memiliki sertifikat dan cap halal resmi.</li>
+<li><b>Halal belum bersertifikat</b>: toko menyatakan bahan halal tetapi belum memiliki cap. Toko tetap dapat tampil dengan label yang jelas dan diarahkan ke program sertifikasi halal gratis.</li>
+<li><b>Nonhalal</b>: toko dapat bergabung dengan keterangan tidak halal yang jelas.</li>
+<li>Pembeli dapat memilih untuk menampilkan semua paket, hanya paket halal, hanya paket bercap halal, atau paket nonhalal.</li></ul></div>
 </div>
 <div class="hl">
-<div><b>Toko F&amp;B</b><p>Penjual, menyiapkan paket</p></div>
+<div><b>Toko kuliner</b><p>Penjual dan penyedia paket</p></div>
 <div><b>Bank pangan</b><p>Calon mitra penyalur sisa</p></div>
-<div><b>Kampus &amp; BEM</b><p>Promosi dan inkubasi</p></div>
-<div><b>DLH &amp; Dinkes</b><p>Data dan standar higiene</p></div>
+<div><b>Kampus dan BEM</b><p>Promosi dan inkubasi</p></div>
+<div><b>DLH dan Dinkes</b><p>Data dan standar higiene</p></div>
 </div>
 </div></section>
 
@@ -196,14 +196,14 @@ input,textarea{font:inherit;font-size:16px;border:1.5px solid var(--silver);bord
 @media(max-width:860px){.mform{grid-template-columns:1fr}}
 </style>
 <section id="mitra"><div class="wrap">
-<div class="head"><div><h2>Daftarkan tokomu</h2><p>Simulasi pendaftaran mitra. Data tidak dikirim ke mana pun.</p></div></div>
+<div class="head"><div><h2>Daftarkan toko Anda</h2><p>Simulasi pendaftaran mitra. Data tidak dikirimkan ke pihak mana pun.</p></div></div>
 <div class="mform">
 <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&q=70" alt="Roti gandum di atas meja">
 <form id="mf">
 <label>Nama toko<input id="m-nama" required placeholder="Contoh: Roti Gebang"></label>
 <label>Jenis usaha<select id="m-jenis"><option>Bakery</option><option>Kafe</option><option>Rumah makan</option><option>Katering</option><option>Minimarket</option><option>Kantin kampus</option></select></label>
 <label>Status halal produk<select id="m-halal"><option>Halal bersertifikat</option><option>Halal belum bersertifikat</option><option>Nonhalal</option></select></label>
-<label>Perkiraan sisa per hari<input id="m-sisa" type="number" min="1" placeholder="misal 8 porsi"></label>
+<label>Perkiraan sisa per hari<input id="m-sisa" type="number" min="1" placeholder="misalnya 8 porsi"></label>
 <button class="btn" type="submit">Kirim pendaftaran (simulasi)</button>
 <div id="mok" class="ok" hidden></div>
 </form>
@@ -216,8 +216,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer b{color:#fff}
 </style>
 <footer><div class="wrap">
-<div><div class="logo" style="color:#fff;font-size:18px">Sisa<b style="color:var(--ice)">Rasa</b></div><p style="margin:8px 0 0">Selamatkan rasa, kurangi sisa. Prototipe untuk tugas kuliah; semua pesanan dan pembayaran hanya simulasi.</p></div>
-<div style="text-align:right"><p style="margin:0">Dibuat oleh <b>Devita Ayu Febriani</b></p><p style="margin:4px 0 0">Kelompok 11 · Foto makanan: Unsplash</p></div>
+<div><div class="logo" style="color:#fff;font-size:18px">Sisa<b style="color:var(--ice)">Rasa</b></div><p style="margin:8px 0 0">Selamatkan rasa, kurangi sisa. Prototipe untuk tugas perkuliahan. Seluruh pesanan dan pembayaran bersifat simulasi.</p></div>
+<div style="text-align:right"><p style="margin:0">Dibuat oleh <b>Devita Ayu Febriani</b></p><p style="margin:4px 0 0">Kelompok 11 | Foto makanan: Unsplash</p></div>
 </div></footer>
 
 <style>
@@ -251,17 +251,17 @@ const IMG=id=>`https://images.unsplash.com/photo-${id}?w=600&q=65`;
 const H={mui:{t:'Halal bersertifikat',c:'h-mui',d:'#1f7a55'},sd:{t:'Halal belum bersertifikat',c:'h-sd',d:'#a35c12'},non:{t:'Nonhalal',c:'h-non',d:'#9b2c3b'}};
 const P=[
 {id:1,toko:'Roti Keputih',nama:'Paket Roti Manis',cat:'Roti',h:'mui',img:'1509440159596-0249088772ff',km:.4,jam:'19.00–20.30',norm:40000,harga:20000,stok:2,isi:'3–4 roti manis dan roti tawar potong',al:'Gluten, susu, telur',alamat:'Jl. Keputih Tegal, Sukolilo'},
-{id:2,toko:'Pastry Gebang',nama:'Paket Croissant & Pastry',cat:'Pastry',h:'mui',img:'1555507036-ab1f4038808a',km:.8,jam:'20.00–21.00',norm:45000,harga:20000,stok:3,isi:'2 croissant dan 2 pastry isi',al:'Gluten, susu, mentega',alamat:'Jl. Gebang Lor, Sukolilo'},
+{id:2,toko:'Pastry Gebang',nama:'Paket Croissant dan Pastry',cat:'Pastry',h:'mui',img:'1555507036-ab1f4038808a',km:.8,jam:'20.00–21.00',norm:45000,harga:20000,stok:3,isi:'2 croissant dan 2 pastry isi',al:'Gluten, susu, mentega',alamat:'Jl. Gebang Lor, Sukolilo'},
 {id:3,toko:'Dapur Bu Sri',nama:'Paket Nasi Goreng',cat:'Makanan berat',h:'sd',img:'1512058564366-18510be2db19',km:.6,jam:'20.30–21.15',norm:30000,harga:14000,stok:4,isi:'2 porsi nasi goreng dan kerupuk',al:'Telur, kecap (kedelai)',alamat:'Jl. Keputih Utara, Sukolilo'},
 {id:4,toko:'Dimsum Mulyosari',nama:'Paket Dimsum Campur',cat:'Makanan berat',h:'mui',img:'1563245372-f21724e3856d',km:1.4,jam:'20.00–21.00',norm:36000,harga:17000,stok:2,isi:'10 dimsum ayam dan udang',al:'Udang, gluten',alamat:'Jl. Mulyosari, Mulyorejo'},
-{id:5,toko:'Kafe Kopi Gebang',nama:'Paket Kue & Kopi',cat:'Minuman',h:'sd',img:'1495474472287-4d71bcdd2085',km:.9,jam:'21.00–22.00',norm:38000,harga:18000,stok:3,isi:'1 kopi susu botol dan 1 potong kue',al:'Susu, gluten',alamat:'Jl. Gebang Wetan, Sukolilo'},
+{id:5,toko:'Kafe Kopi Gebang',nama:'Paket Kue dan Kopi',cat:'Minuman',h:'sd',img:'1495474472287-4d71bcdd2085',km:.9,jam:'21.00–22.00',norm:38000,harga:18000,stok:3,isi:'1 kopi susu botol dan 1 potong kue',al:'Susu, gluten',alamat:'Jl. Gebang Wetan, Sukolilo'},
 {id:6,toko:'Mie Babi Klampis',nama:'Paket Mie Char Siu',cat:'Makanan berat',h:'non',img:'1569718212165-3a8278d5f624',km:2.1,jam:'20.30–21.30',norm:42000,harga:19000,stok:2,isi:'2 porsi mie dengan char siu babi',al:'Gluten, kedelai, babi',alamat:'Jl. Klampis Jaya, Sukolilo'},
 {id:7,toko:'Sweet Corner ITS',nama:'Paket Cupcake',cat:'Kue',h:'mui',img:'1486427944299-d1955d23e34d',km:.3,jam:'18.30–19.30',norm:36000,harga:16000,stok:5,isi:'4 cupcake rasa acak',al:'Gluten, susu, telur',alamat:'Kantin Pusat ITS, Sukolilo'},
 {id:8,toko:'Donat Kampus',nama:'Paket Donat Glaze',cat:'Kue',h:'sd',img:'1551024601-bec78aea704b',km:1.1,jam:'19.30–20.30',norm:30000,harga:13000,stok:4,isi:'5 donat dengan topping acak',al:'Gluten, susu, telur',alamat:'Jl. Kejawan Putih, Mulyorejo'},
-{id:9,toko:'Sushi Teknik',nama:'Paket Sushi Roll',cat:'Makanan berat',h:'non',img:'1579871494447-9811cf80d66c',km:1.7,jam:'21.00–21.45',norm:55000,harga:25000,stok:2,isi:'12 potong sushi roll (memakai mirin)',al:'Ikan, kedelai, wijen',alamat:'Jl. Arif Rahman Hakim, Sukolilo'},
+{id:9,toko:'Sushi Teknik',nama:'Paket Sushi Roll',cat:'Makanan berat',h:'non',img:'1579871494447-9811cf80d66c',km:1.7,jam:'21.00–21.45',norm:55000,harga:25000,stok:2,isi:'12 potong sushi roll (menggunakan mirin)',al:'Ikan, kedelai, wijen',alamat:'Jl. Arif Rahman Hakim, Sukolilo'},
 {id:10,toko:'Pizza Mulyorejo',nama:'Paket Pizza Slice',cat:'Makanan berat',h:'mui',img:'1513104890138-7c749659a591',km:2.4,jam:'21.30–22.15',norm:48000,harga:22000,stok:3,isi:'4 slice pizza varian acak',al:'Gluten, susu',alamat:'Jl. Mulyorejo Utara'},
 {id:11,toko:'Bowl Sehat Gebang',nama:'Paket Salad Bowl',cat:'Makanan berat',h:'sd',img:'1546069901-ba9599a7e63c',km:.7,jam:'19.30–20.30',norm:40000,harga:18000,stok:2,isi:'1 salad bowl dan 1 roti gandum',al:'Wijen, kacang',alamat:'Jl. Gebang Kidul, Sukolilo'},
-{id:12,toko:'Kafe Wine & Pasta',nama:'Paket Pasta Saus Wine',cat:'Makanan berat',h:'non',img:'1626804475297-41608ea09aeb',km:2.9,jam:'21.00–22.00',norm:60000,harga:28000,stok:1,isi:'1 porsi pasta dengan saus berbahan wine',al:'Gluten, susu, alkohol',alamat:'Jl. Dharmahusada Indah'},
+{id:12,toko:'Kafe Wine dan Pasta',nama:'Paket Pasta Saus Wine',cat:'Makanan berat',h:'non',img:'1626804475297-41608ea09aeb',km:2.9,jam:'21.00–22.00',norm:60000,harga:28000,stok:1,isi:'1 porsi pasta dengan saus berbahan wine',al:'Gluten, susu, alkohol',alamat:'Jl. Dharmahusada Indah'},
 {id:13,toko:'Roti Bakar Sukolilo',nama:'Paket Sandwich',cat:'Roti',h:'mui',img:'1528735602780-2552fd46c7af',km:1,jam:'20.00–21.00',norm:34000,harga:15000,stok:3,isi:'2 sandwich isi acak',al:'Gluten, telur, susu',alamat:'Jl. Teknik Kimia, Sukolilo'},
 {id:14,toko:'Cake House Unair',nama:'Paket Kue Potong',cat:'Kue',h:'mui',img:'1578985545062-69928b1d9587',km:3.2,jam:'20.30–21.30',norm:50000,harga:22000,stok:2,isi:'3 potong kue tart rasa acak',al:'Gluten, susu, telur',alamat:'Jl. Dharmawangsa, Gubeng'}];
 const HF=[['all','Semua'],['halal','Semua halal'],['mui','Halal bersertifikat'],['sd','Halal belum bersertifikat'],['non','Nonhalal']];
@@ -274,7 +274,7 @@ const badge=h=>`<span class="badge ${H[h].c}">${h==='mui'?'<span class="halalmar
 function chips(){
  $('fHalal').innerHTML=HF.map(([k,t])=>`<button type="button" class="chip" id="h-${k}" data-h="${k}" aria-pressed="${st.h===k}">${k!=='all'&&k!=='halal'?`<span class="dot" style="background:${H[k].d}"></span>`:''}${t}</button>`).join(' ');
  $('fCat').innerHTML=CATS.map(c=>`<button type="button" class="chip" data-c="${c}" aria-pressed="${st.c===c}">${c}</button>`).join(' ');
- const lg={all:'Menampilkan semua paket: halal bersertifikat, halal belum bersertifikat, dan nonhalal.',halal:'Menampilkan semua paket halal, baik yang sudah bercap maupun belum.',mui:'Hanya paket dari toko yang sudah punya sertifikat dan cap halal.',sd:'Paket yang dinyatakan halal oleh toko, tetapi tokonya belum punya cap halal resmi.',non:'Paket nonhalal (mengandung babi, alkohol, atau bahan tidak halal lain).'};
+ const lg={all:'Menampilkan semua paket: halal bersertifikat, halal belum bersertifikat, dan nonhalal.',halal:'Menampilkan semua paket halal, baik yang sudah bercap maupun belum.',mui:'Hanya paket dari toko yang sudah memiliki sertifikat dan cap halal.',sd:'Paket yang dinyatakan halal oleh toko, tetapi tokonya belum memiliki cap halal resmi.',non:'Paket nonhalal (mengandung babi, alkohol, atau bahan tidak halal lain).'};
  $('legend').textContent=lg[st.h];
 }
 function render(){
@@ -282,7 +282,7 @@ function render(){
  let r=P.filter(p=>st.h==='all'||(st.h==='halal'?p.h!=='non':p.h===st.h)).filter(p=>st.c==='Semua'||p.cat===st.c).filter(p=>!st.q||(p.toko+' '+p.nama+' '+p.isi+' '+p.cat).toLowerCase().includes(st.q));
  const sf={dist:(a,b)=>a.km-b.km,price:(a,b)=>a.harga-b.harga,save:(a,b)=>(b.norm-b.harga)/b.norm-(a.norm-a.harga)/a.norm,time:(a,b)=>a.jam.localeCompare(b.jam)};
  r.sort(sf[st.s]);
- $('list').innerHTML=r.length?r.map(p=>`<article class="card"><div class="ph"><img loading="lazy" src="${IMG(p.img)}" alt="${esc(p.nama)}">${badge(p.h)}<span class="dist">${String(p.km).replace('.',',')} km</span></div><div class="bd"><h3>${esc(p.nama)}</h3><div class="meta">${esc(p.toko)} · ${esc(p.cat)}</div><div class="meta">Ambil ${p.jam}</div><div class="price"><b>${rp(p.harga)}</b><s>${rp(p.norm)}</s></div><div class="stock">${p.stok?`Sisa ${p.stok} paket`:'Habis untuk hari ini'}</div><button class="btn" type="button" data-o="${p.id}" ${p.stok?'':'disabled'}>${p.stok?'Pesan paket':'Habis'}</button></div></article>`).join(''):'<div class="empty">Belum ada paket yang cocok dengan filter ini. Coba ubah filter atau kata kunci.</div>';
+ $('list').innerHTML=r.length?r.map(p=>`<article class="card"><div class="ph"><img loading="lazy" src="${IMG(p.img)}" alt="${esc(p.nama)}">${badge(p.h)}<span class="dist">${String(p.km).replace('.',',')} km</span></div><div class="bd"><h3>${esc(p.nama)}</h3><div class="meta">${esc(p.toko)}, ${esc(p.cat)}</div><div class="meta">Ambil ${p.jam}</div><div class="price"><b>${rp(p.harga)}</b><s>${rp(p.norm)}</s></div><div class="stock">${p.stok?`Sisa ${p.stok} paket`:'Habis untuk hari ini'}</div><button class="btn" type="button" data-o="${p.id}" ${p.stok?'':'disabled'}>${p.stok?'Pesan paket':'Habis'}</button></div></article>`).join(''):'<div class="empty">Belum ada paket yang sesuai dengan filter ini. Silakan ubah filter atau kata kunci.</div>';
  $('orderCount').textContent=orders.length;
 }
 function open(id){cur=P.find(p=>p.id==id);step=1;qty=1;give=false;pay='QRIS';draw();$('ov').classList.add('on');document.body.style.overflow='hidden'}
@@ -292,26 +292,26 @@ function qr(seed){let s=seed,c='';for(let y=0;y<21;y++)for(let x=0;x<21;x++){s=(
 function draw(){
  const p=cur,tot=p.harga*qty,fee=0;let h='';
  if(step===1)h=`${prog()}<h3>${esc(p.nama)}</h3>${badge(p.h).replace('badge','badge" style="position:static;width:max-content')}
- <dl class="kv"><dt>Toko</dt><dd>${esc(p.toko)}</dd><dt>Alamat</dt><dd>${esc(p.alamat)} · ${String(p.km).replace('.',',')} km</dd><dt>Isi</dt><dd>${esc(p.isi)}</dd><dt>Jam ambil</dt><dd>${p.jam}</dd><dt>Alergen</dt><dd>${esc(p.al)}</dd><dt>Harga</dt><dd>${rp(p.harga)} <s style="color:#8a94a8">${rp(p.norm)}</s></dd></dl>
- <p class="small">Isi persis ditentukan toko dari produk yang tersisa hari ini. Status halal diisi toko dan dicek tim saat verifikasi.</p>
+ <dl class="kv"><dt>Toko</dt><dd>${esc(p.toko)}</dd><dt>Alamat</dt><dd>${esc(p.alamat)} (${String(p.km).replace('.',',')} km)</dd><dt>Isi</dt><dd>${esc(p.isi)}</dd><dt>Jam ambil</dt><dd>${p.jam}</dd><dt>Alergen</dt><dd>${esc(p.al)}</dd><dt>Harga</dt><dd>${rp(p.harga)} <s style="color:#8a94a8">${rp(p.norm)}</s></dd></dl>
+ <p class="small">Isi paket ditentukan toko dari produk yang tersisa pada hari itu. Status halal diisi oleh toko dan diperiksa tim saat verifikasi.</p>
  <button class="btn" id="next" type="button">Lanjut pesan</button>`;
- if(step===2)h=`${prog()}<h3>Atur pesanan</h3><div class="qty"><button type="button" id="minus" aria-label="Kurangi">−</button><b id="qv">${qty}</b><button type="button" id="plus" aria-label="Tambah">+</button><span class="small">maks. ${Math.min(2,p.stok)} paket per akun</span></div>
- <label>Nama pengambil<input id="nm" value="${esc(nm)}" placeholder="Nama sesuai yang akan disebut di kasir"></label>
- <label class="chk"><input type="checkbox" id="give" ${give?'checked':''}> Beli untuk Berbagi: paket diserahkan toko ke bank pangan mitra</label>
+ if(step===2)h=`${prog()}<h3>Atur pesanan</h3><div class="qty"><button type="button" id="minus" aria-label="Kurangi">−</button><b id="qv">${qty}</b><button type="button" id="plus" aria-label="Tambah">+</button><span class="small">maksimal ${Math.min(2,p.stok)} paket per akun</span></div>
+ <label>Nama pengambil<input id="nm" value="${esc(nm)}" placeholder="Nama yang akan disebutkan di kasir"></label>
+ <label class="chk"><input type="checkbox" id="give" ${give?'checked':''}> Beli untuk Berbagi: paket diserahkan toko kepada bank pangan mitra</label>
  <div class="sum"><div><span>${qty} × ${rp(p.harga)}</span><span>${rp(tot)}</span></div><div><span>Ongkos kirim</span><span>Rp0 (ambil sendiri)</span></div><div class="t"><span>Total</span><span>${rp(tot)}</span></div></div>
  <button class="btn" id="next" type="button">Lanjut ke pembayaran</button>`;
  if(step===3)h=`${prog()}<h3>Pembayaran (simulasi)</h3><div class="pay">${['QRIS','GoPay','OVO','DANA'].map(m=>`<label><input type="radio" name="pm" value="${m}" ${pay===m?'checked':''}> ${m}</label>`).join('')}</div>
- ${qr(p.id*7+qty)}<p class="center small">Ini bukan QR pembayaran asli. Tidak ada uang yang ditarik.</p>
+ ${qr(p.id*7+qty)}<p class="center small">Kode QR ini bukan kode pembayaran asli dan tidak ada dana yang ditarik.</p>
  <div class="sum"><div class="t"><span>Total dibayar</span><span>${rp(tot)}</span></div></div>
  <button class="btn" id="next" type="button">Saya sudah bayar (simulasi)</button>`;
  if(step===4){const o=orders[orders.length-1];h=`${prog()}<h3 class="center">Pesanan berhasil</h3><div class="code chrome" id="pickupCode">${o.code}</div>
- <p class="center" style="margin:0">${give?'Paket akan diserahkan toko ke bank pangan mitra. Terima kasih sudah berbagi.':`Tunjukkan kode ini ke kasir <b>${esc(p.toko)}</b>.`}</p>
- <dl class="kv"><dt>Atas nama</dt><dd>${esc(o.nm)}</dd><dt>Paket</dt><dd>${qty} × ${esc(p.nama)}</dd><dt>Jam ambil</dt><dd>${p.jam}</dd><dt>Bayar</dt><dd>${pay} · ${rp(tot)}</dd><dt>Alamat</dt><dd>${esc(p.alamat)}</dd></dl>
+ <p class="center" style="margin:0">${give?'Paket akan diserahkan toko kepada bank pangan mitra. Terima kasih telah berbagi.':`Tunjukkan kode ini kepada kasir <b>${esc(p.toko)}</b>.`}</p>
+ <dl class="kv"><dt>Atas nama</dt><dd>${esc(o.nm)}</dd><dt>Paket</dt><dd>${qty} × ${esc(p.nama)}</dd><dt>Jam ambil</dt><dd>${p.jam}</dd><dt>Bayar</dt><dd>${pay}, ${rp(tot)}</dd><dt>Alamat</dt><dd>${esc(p.alamat)}</dd></dl>
  <button class="btn" id="done" type="button">Selesai</button>`}
  $('md').innerHTML=`<button class="x" id="x" type="button" aria-label="Tutup">×</button><div class="top"><img src="${IMG(p.img)}" alt=""></div><div class="in">${h}</div>`;
 }
 function showOrders(){
- $('md').innerHTML=`<button class="x" id="x" type="button" aria-label="Tutup">×</button><div class="in"><h3>Pesanan saya</h3>${orders.length?`<div class="olist">${orders.slice().reverse().map(o=>`<div class="oi"><div><b>${esc(o.nama)}</b><div class="small">${esc(o.toko)} · ambil ${o.jam} · ${o.qty} paket</div></div><b style="font-family:Unbounded">${o.code}</b></div>`).join('')}</div>`:'<p class="small">Belum ada pesanan. Pilih paket di daftar untuk mencoba simulasi.</p>'}<p class="small">Riwayat ini hanya tersimpan selama halaman terbuka.</p></div>`;
+ $('md').innerHTML=`<button class="x" id="x" type="button" aria-label="Tutup">×</button><div class="in"><h3>Pesanan saya</h3>${orders.length?`<div class="olist">${orders.slice().reverse().map(o=>`<div class="oi"><div><b>${esc(o.nama)}</b><div class="small">${esc(o.toko)}, ambil pukul ${o.jam}, ${o.qty} paket</div></div><b style="font-family:Unbounded">${o.code}</b></div>`).join('')}</div>`:'<p class="small">Belum ada pesanan. Pilih paket pada daftar untuk mencoba simulasi.</p>'}<p class="small">Riwayat ini hanya tersimpan selama halaman dibuka.</p></div>`;
  $('ov').classList.add('on');
 }
 document.addEventListener('click',e=>{
@@ -334,7 +334,7 @@ $('ov').addEventListener('click',e=>{if(e.target.id==='ov')close()});
 addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 $('q').addEventListener('input',e=>{st.q=e.target.value.trim().toLowerCase();render()});
 $('sort').addEventListener('change',e=>{st.s=e.target.value;render()});
-$('mf').addEventListener('submit',e=>{e.preventDefault();$('mok').hidden=false;$('mok').textContent=`Terima kasih, ${$('m-nama').value}. Tim SisaRasa akan menghubungi untuk verifikasi NIB dan status halal (simulasi).`;e.target.reset()});
+$('mf').addEventListener('submit',e=>{e.preventDefault();$('mok').hidden=false;$('mok').textContent=`Terima kasih, ${$('m-nama').value}. Tim SisaRasa akan menghubungi Anda untuk verifikasi NIB dan status halal (simulasi).`;e.target.reset()});
 render();
 }
 </script>
